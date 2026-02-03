@@ -1,0 +1,5 @@
+- leitura de arquivos de configuração
+- abrir socket e escutar em uma porta
+- lidar com as conexoes (multithreaded ou nao)
+- ler requests e interpretá-los
+- enviar resposta 
